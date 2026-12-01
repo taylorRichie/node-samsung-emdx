@@ -7,3 +7,19 @@ web/.queue/
 web/.displays/
 Artwork/
 .claude/
+
+# Agent-local settings / permission allowlists - never commit
+# (agent-local-secrets sweep t_17053668). The "yes, and don't ask again"
+# approval habit persists exact command strings (incl. any secrets) into
+# these project-local files; rules live in the TRACKED .gitignore so the
+# protection travels with every clone.
+.mcp.json
+mcp.json
+.cursor/
+.codex/
+.gemini/
+.aider*
+.continue/
+.windsurf/
+.roo/
+.roomodes
